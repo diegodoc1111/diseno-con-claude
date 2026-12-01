@@ -1,0 +1,21 @@
+LAS 8 PÁGINAS PARA QUE CLAUDE DISEÑE TU WEB SIN QUE PAREZCA HECHA CON IA (@soydiegoosorio)
+
+1. Mobbin — https://mobbin.com — Pantallas de apps y páginas reales para inspirarte. Tiene plan gratis.
+2. Inspora — https://inspora.design — Galería de diseños de páginas web, marcas y productos.
+3. Designeer — https://designeer.xyz — Directorio de inspiración, componentes y secciones bien hechas.
+4. 21st.dev — https://21st.dev — Heroes (la parte de arriba de la página) y componentes que se instalan con un comando.
+5. Magic UI — https://magicui.design — Componentes animados, como los logos que se mueven. Muchos son gratis.
+6. React Bits — https://reactbits.dev — Títulos animados, textos y fondos con movimiento, gratis.
+7. Uiverse — https://uiverse.io — Botones, tarjetas y efectos hechos por la comunidad, gratis.
+8. Stick It Up — https://stickitupx.com — Stickers para darle personalidad a tu página, de código abierto.
+
+1 · COPIA EL ESTILO (con la captura de una página de Mobbin, Inspora o Designeer):
+Haz mi landing con este estilo, pero con mis colores.
+
+2 · COPIA EL COMPONENTE (lo que copies de 21st.dev, Magic UI, React Bits o Uiverse):
+Instálame esto en mi landing: [pega aquí el comando que copiaste, por ejemplo npx shadcn@latest add "https://21st.dev/r/…"]
+
+3 · DALE PERSONALIDAD:
+Instala Stick It Up (npm i stick-it-up@latest) y ponle stickers a mi página.
+
+Para verla: «ábreme la página en el navegador». El código queda en tu carpeta: es tuyo.
